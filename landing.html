@@ -1,0 +1,96 @@
+<div class="landing">
+  <header class="landing-head">
+    <div class="wrap landing-menu">
+      <a class="wordmark" href="?page=home" aria-label="Ясно, главная"><span class="logo"></span>Ясно</a>
+      <nav aria-label="Промостраница">
+        <a href="#how">Как работает</a><a href="#who">Кому</a><a href="?page=catalog&amp;mode=farm">Продукты</a>
+      </nav>
+      <div class="landing-actions">
+        <a href="?page=overview&amp;mode=farm">Кабинет фермы</a>
+        <a href="?page=overview&amp;mode=shop">Кабинет лавки</a>
+        <a class="action solid" href="#pilot">Попробовать пилот</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="band hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">Паспорт продукта по QR-коду</span>
+        <h1>Покажите покупателю, откуда ваш творог</h1>
+        <p>Покупатель сканирует QR на ценнике и видит ферму, состав, дату партии и отзывы. В кабинете видно, сколько раз открыли паспорт.</p>
+        <div class="actions"><a class="action solid" href="#pilot">Попробовать пилот</a><a class="action outline" href="{{passport}}">Открыть пример</a></div>
+        <div class="hero-facts"><div><strong>QR на ценнике</strong><small>Паспорт открывается прямо у полки</small></div></div>
+      </div>
+      <div class="hero-art" aria-label="Ценник и паспорт домашнего творога">
+        <a class="label-sample" href="{{passport}}">
+          <small>ФЕРМА САФРОНОВЫХ</small><strong>Творог<br>домашний</strong>
+          <span>9% · 350 г</span>
+          <img src="{{hero_qr}}" alt="QR-код паспорта творога">
+        </a>
+        <a class="phone" href="{{passport}}">
+          <span class="phone-head"><span class="logo"></span>Ферма Сафроновых</span>
+          <span class="phone-title"><strong>Творог домашний 9%</strong><small>Партия № 1016</small></span>
+          <span class="phone-row"><b>Состав</b><small>Цельное молоко и закваска</small></span>
+          <span class="phone-row"><b>Аллергены</b><small>Молоко и лактоза</small></span>
+          <span class="phone-row"><b>Отзывы покупателей</b><small>Оставить отзыв</small></span>
+          <span class="phone-cta">Открыть паспорт</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band white">
+    <div class="wrap">
+      <span class="eyebrow">Почему это важно</span>
+      <h2>Покупатель хочет знать, откуда продукт</h2>
+      <p class="lead">На ценнике мало места. В паспорте можно показать, где сделали продукт, что в составе и когда выпустили партию.</p>
+      <div class="grid three">
+        <article class="tile"><span class="eyebrow">Покупатель</span><h3>Состав и срок годности видны сразу</h3><p>Паспорт продукта открывается на телефоне прямо у полки.</p></article>
+        <article class="tile"><span class="eyebrow">Ферма</span><h3>Можно рассказать о продукте</h3><p>В карточке есть история фермы, информация о партии и форма отзыва.</p></article>
+        <article class="tile dark"><span class="eyebrow">Лавка</span><h3>Видно, какие продукты интересуют покупателей</h3><p>В кабинете собраны переходы с ценников и отзывы о товарах.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" id="how">
+    <div class="wrap">
+      <h2>Как это работает</h2>
+      <div class="grid four">
+        <a class="tile step" href="?page=products&amp;mode=farm"><span class="step-number">1</span><h3>Проверьте паспорт</h3><p>В карточке есть состав, аллергены и данные партии.</p></a>
+        <a class="tile step" href="?page=labels&amp;mode=shop"><span class="step-number">2</span><h3>Разместите QR на ценнике</h3><p>Скачайте код для нужного товара и добавьте его на ценник.</p></a>
+        <a class="tile step" href="{{passport}}"><span class="step-number">3</span><h3>Покупатель открывает паспорт</h3><p>Камера телефона считывает код на полке.</p></a>
+        <a class="tile step dark" href="?page=reviews&amp;mode=farm"><span class="step-number">4</span><h3>Читайте отзывы</h3><p>Оценки и комментарии появляются в кабинете.</p></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band white" id="who">
+    <div class="wrap">
+      <h2>Для фермы и лавки</h2>
+      <div class="grid two">
+        <article class="tile green"><span class="eyebrow">Ферма</span><h3>Паспорта продуктов и партии</h3>
+          <ul><li>Состав, аллергены и КБЖУ</li><li>Даты сбора, изготовления и сроки годности</li><li>QR для ценников и отзывы покупателей</li></ul>
+          <a class="text-link" href="?page=overview&amp;mode=farm">Открыть кабинет фермы →</a>
+        </article>
+        <article class="tile peach"><span class="eyebrow">Лавка</span><h3>QR-коды для товаров на полке</h3>
+          <ul><li>Каталог фермерских продуктов</li><li>Скачивание QR для ценников</li><li>Переходы по QR и отзывы о товарах</li></ul>
+          <a class="text-link" href="?page=overview&amp;mode=shop">Открыть кабинет лавки →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap compare-grid">
+      <div><span class="eyebrow">Пример на полке</span><h2>Паспорт домашнего творога</h2>
+        <p class="lead">Посмотрите, что увидит покупатель после сканирования ценника.</p>
+        <a class="text-link" href="{{passport}}">Посмотреть паспорт →</a>
+      </div>
+      <div class="sample-pair">
+        <div class="sample plain"><small>Ценник</small><strong>Творог домашний 9%</strong><span>350 г</span></div>
+        <a class="sample" href="{{passport}}"><small>Ценник с QR</small><strong>Творог домашний 9%</strong><span>350 г</span><img src="{{hero_qr}}" alt="QR-код паспорта творога"></a>
+      </div>
+    </div>
+  </section>
+</div>
